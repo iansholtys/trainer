@@ -1,0 +1,5 @@
+name: Trainer
+machine_name: trainer
+version: 0.0.1
+requirements:
+  - genrpg:>=0.0.1
